@@ -1,0 +1,54 @@
+body {
+    background-color: #2f74b5;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.card {
+    border-radius: 30px;
+    padding: 30px;
+    max-width: 500px;
+    width: 100%;
+}
+
+.icon-bank {
+    font-size: 45px;
+    color: #2f74b5;
+}
+
+.btn-custom {
+    background-color: #5fa0d8;
+    color: white;
+    border: none;
+    height: 38px;
+    user-select: none;
+}
+
+
+.btn-custom:hover,
+.btn-custom:focus,
+.btn-custom:active {
+    background-color: #5fa0d8;
+    color: white;
+    box-shadow: none;
+}
+
+.footer-text {
+    color: white;
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+
+.no-spinner::-webkit-inner-spin-button,
+.no-spinner::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+.no-spinner {
+    -moz-appearance: textfield;
+}
